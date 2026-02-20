@@ -1,0 +1,57 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:cambria;
+}
+
+body {
+    height:100vh;
+    width:100vw;
+
+    background-color:magenta;
+
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* GAME CONTAINER */
+#game-container {
+    position:relative;
+    height:384px;
+    width:512px;
+
+    background-color:hsl(174 72% 60% / 1);
+    
+    overflow: hidden;
+}
+
+.squares {
+    position:absolute;
+    
+    height:10px;
+    width:10px;
+
+    background-color:hsl(0 100% 50% / 1);
+    border:2.5px outset red;
+    border-radius:2px;
+
+    text-shadow:transparent 5px 5px 25px;
+    color:transparent;
+
+    text-align:center;
+}
+
+/* WINNER NUMBER */
+
+.G {
+    font-size:100px;
+    font-weight: bolder;
+    text-decoration: underline;
+    text-shadow:darkgoldenrod 5px 5px 25px;
+    color:gold;
+
+    display:none;
+    justify-content: center;
+}
