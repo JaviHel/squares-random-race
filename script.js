@@ -18,7 +18,6 @@ let SQUARE = {
 }
 
 // Square Creator
-let bgClr = 174
 let num = 1
 let arrayPstn = 0
 let howMany = 50; 
@@ -80,9 +79,6 @@ function frames() {
     y-=2
     squares[rndmNmbr].style.top = y + 'px';
 
-    bgClr-=.1
-    gameContainer.style.backgroundColor = `hsl(${bgClr} 72% 60% / 0.8)`
-
 
     if (parseInt(squares[rndmNmbr].style.top)<=0) {
         idsArray.forEach(id=>{
@@ -94,8 +90,6 @@ function frames() {
         number.innerText = squares[rndmNmbr].innerText
         window.addEventListener('keydown', resetGameBttn)
     }
-
-    
 }
 
 

@@ -3,6 +3,7 @@
     padding:0;
     box-sizing:border-box;
     font-family:cambria;
+    user-select: none;
 }
 
 body {
@@ -22,7 +23,7 @@ body {
     height:384px;
     width:512px;
 
-    background-color:hsl(174 72% 60% / 1);
+    background-color:turquoise;
     
     overflow: hidden;
 }
